@@ -10,12 +10,14 @@ public final class EpoxyRender {
     private EpoxyRender() {}
 
     private static final RenderPipeline STORAGE_THROUGH_WALLS =
-        RenderPipelines.register(
-            RenderPipeline.builder(RenderPipelines.DEBUG_FILLED_SNIPPET)
-                .withLocation(
-                    Identifier.of("epoxy", "pipeline/storage_through_walls")
-                )
-                .withDepthTestFunction(DepthTestFunction.NO_DEPTH_TEST)
-                .build()
-        );
+        RenderPipeline.builder(RenderPipelines.DEBUG_FILLED_SNIPPET)
+            .withLocation(
+                Identifier.of("epoxy", "pipeline/storage_through_walls")
+            )
+            .withDepthTestFunction(DepthTestFunction.NO_DEPTH_TEST)
+            .build();
+
+    public static void initialize() {
+        // Rendering registration will be added next.
+    }
 }

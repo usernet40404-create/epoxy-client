@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "epoxy",
+  "version": "${version}",
+  "name": "Epoxy Client",
+  "description": "A customizable Minecraft client with ESP, tracers and player monitoring.",
+  "authors": ["Epoxy Client"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.epoxy.EpoxyClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

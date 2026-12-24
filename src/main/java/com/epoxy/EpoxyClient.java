@@ -26,6 +26,7 @@ public class EpoxyClient implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
         EpoxyEsp.initialize();
+        EpoxyRender.initialize();
 
         var category = KeyBinding.Category.create(
             Identifier.of(MOD_ID, "main")
